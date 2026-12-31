@@ -8,6 +8,10 @@ ARISTA adalah aplikasi Android pendamping untuk pemindaian dan pengarsipan dokum
   <img src="docs/showcase-promosi.png" alt="Showcase ARISTA: arsip digital, pengelolaan BMN masuk, dan To-Do Kantor" width="800">
 </div>
 
+## Unduh APK Demo
+
+[Unduh ARISTA Demo v2.1.0 (APK)](https://github.com/ofy424/arista/releases/download/v2.1.0-demo/ARISTA-demo-v2.1.0.apk) dari [GitHub Releases](https://github.com/ofy424/arista/releases/tag/v2.1.0-demo). APK ini adalah build demo yang ditandatangani dengan debug key, bukan rilis produksi, dan memerlukan Android 8.0 (API 26) atau lebih baru. Jika terjadi konflik tanda tangan dengan versi yang sudah terpasang, cadangkan dokumen lokal sebelum menghapus versi lama.
+
 ## Hubungan antar-repository
 
 ARISTA Android menghubungkan dua aplikasi web melalui halaman portalnya. Aplikasi membuka keduanya di dalam WebView; kode Android, kode kedua web app, dan penyimpanannya tetap dikelola di repository masing-masing.
