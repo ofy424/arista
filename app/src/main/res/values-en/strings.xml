@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ARISTA</string>
+    <string name="home_subtitle">PDF Document Scanner</string>
+    <string name="portal_subtitle">Archive &amp; Asset Inventory</string>
+    <string name="hero_title">ARISTA</string>
+    <string name="hero_subtitle">Digital Archive and Incoming Asset Transfer Inventory</string>
+    <string name="hero_version">v%1$s • 2027</string>
+    <string name="portal_badge_open">Open Service</string>
+    <string name="portal_scan_title">Scan Document</string>
+    <string name="portal_scan_desc">Scan &amp; save documents digitally</string>
+    <string name="portal_bmn_title">Transfer BMN Masuk</string>
+    <string name="portal_bmn_desc">Receipt &amp; Recording of Incoming State-Owned Assets (BMN)</string>
+    <string name="portal_todo_title">To-Do List</string>
+    <string name="portal_todo_desc">Daily tasks &amp; work checklist</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_scan">Scan</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_share">Share</string>
+    <string name="action_share_whatsapp">WhatsApp</string>
+    <string name="action_save_downloads">Save to Downloads</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_more_options">More options</string>
+
+    <string name="search_placeholder">Search name or OCR text…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="ocr_badge">OCR</string>
+    <string name="ocr_processing">Reading text (OCR) &amp; building PDF…</string>
+    <string name="action_ocr_text">OCR Text</string>
+    <string name="action_copy_text">Copy Text</string>
+    <string name="msg_text_copied">OCR text copied</string>
+    <string name="ocr_empty_text">No text detected in this document.</string>
+    <string name="empty_history_title">No documents yet</string>
+    <string name="empty_history_subtitle">Tap the Scan button below to scan a document into PDF.</string>
+    <string name="empty_search_title">No matching documents</string>
+    <string name="empty_search_subtitle">Try another keyword to search your scan history.</string>
+
+    <plurals name="page_count">
+        <item quantity="one">%1$d page</item>
+        <item quantity="other">%1$d pages</item>
+    </plurals>
+
+    <string name="save_dialog_title">Save Document</string>
+    <string name="save_dialog_label">PDF file name</string>
+    <string name="save_dialog_helper">The .pdf extension is added automatically</string>
+    <string name="save_dialog_error_empty">File name cannot be empty</string>
+
+    <string name="rename_dialog_title">Rename Document</string>
+    <string name="delete_dialog_title">Delete Document?</string>
+    <string name="delete_dialog_message">Document \"%1$s\" will be permanently deleted from history.</string>
+
+    <string name="viewer_page_indicator">Page %1$d / %2$d</string>
+    <string name="viewer_error_load">Failed to open PDF file.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_language_section">Language</string>
+    <string name="settings_language_indonesian">Indonesia</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_system">Follow System</string>
+    <string name="settings_about_section">About</string>
+    <string name="settings_version_label">Version</string>
+    <string name="settings_offline_note">Works completely offline, no account and no ads.</string>
+
+    <string name="msg_scan_saved">Document saved</string>
+    <string name="msg_scan_cancelled">Scan cancelled</string>
+    <string name="msg_scan_failed">Failed to start scanner: %1$s</string>
+    <string name="msg_renamed">Document renamed</string>
+    <string name="msg_deleted">Document deleted</string>
+    <string name="msg_saved_downloads">Saved to Downloads folder</string>
+    <string name="msg_save_downloads_failed">Failed to save to Downloads</string>
+    <string name="msg_whatsapp_not_installed">WhatsApp is not installed, opening share sheet…</string>
+    <string name="msg_share_chooser_title">Share PDF</string>
+</resources>

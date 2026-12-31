@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple paper sheet -->
+    <path
+        android:fillColor="#F4F4F6"
+        android:pathData="M36,28 L62,28 L72,38 L72,80 C72,81.6 70.6,83 69,83 L39,83 C37.4,83 36,81.6 36,80 Z" />
+    <path
+        android:fillColor="#D4D4D8"
+        android:pathData="M62,28 L62,38 L72,38 Z" />
+    <!-- Subtle document lines -->
+    <path
+        android:fillColor="#27272A"
+        android:pathData="M43,47 L65,47 L65,50 L43,50 Z M43,55 L65,55 L65,58 L43,58 Z M43,63 L58,63 L58,66 L43,66 Z" />
+    <!-- Gold scanner corners -->
+    <path
+        android:strokeColor="#F5C451"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M27,36 L27,23 L40,23" />
+    <path
+        android:strokeColor="#F5C451"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M68,23 L81,23 L81,36" />
+    <path
+        android:strokeColor="#F5C451"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M27,72 L27,85 L40,85" />
+    <path
+        android:strokeColor="#F5C451"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M68,85 L81,85 L81,72" />
+</vector>

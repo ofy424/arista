@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ARISTA</string>
+    <string name="home_subtitle">Pemindai Dokumen PDF</string>
+    <string name="portal_subtitle">Arsip &amp; Inventaris Aset</string>
+    <string name="hero_title">ARISTA</string>
+    <string name="hero_subtitle">Arsip Digital dan Inventaris Aset Transfer Masuk</string>
+    <string name="hero_version">v%1$s • 2027</string>
+    <string name="portal_badge_open">Layanan Terbuka</string>
+    <string name="portal_scan_title">Scan Dokumen</string>
+    <string name="portal_scan_desc">Pindai &amp; simpan dokumen secara digital</string>
+    <string name="portal_bmn_title">Transfer BMN Masuk</string>
+    <string name="portal_bmn_desc">Penerimaan &amp; Pencatatan Transfer Barang Milik Negara (BMN)</string>
+    <string name="portal_todo_title">To-Do List</string>
+    <string name="portal_todo_desc">Daftar tugas &amp; catatan pekerjaan harian</string>
+    <string name="action_refresh">Muat ulang</string>
+    <string name="action_scan">Scan</string>
+    <string name="action_settings">Pengaturan</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_rename">Ganti Nama</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_share_whatsapp">WhatsApp</string>
+    <string name="action_save_downloads">Simpan ke Unduhan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_more_options">Opsi lainnya</string>
+
+    <string name="search_placeholder">Cari nama atau isi teks…</string>
+    <string name="clear_search">Hapus pencarian</string>
+    <string name="ocr_badge">OCR</string>
+    <string name="ocr_processing">Membaca teks (OCR) &amp; membuat PDF…</string>
+    <string name="action_ocr_text">Teks OCR</string>
+    <string name="action_copy_text">Salin Teks</string>
+    <string name="msg_text_copied">Teks OCR disalin</string>
+    <string name="ocr_empty_text">Tidak ada teks yang terdeteksi pada dokumen ini.</string>
+    <string name="empty_history_title">Belum ada dokumen</string>
+    <string name="empty_history_subtitle">Ketuk tombol Scan di bawah untuk memindai dokumen menjadi PDF.</string>
+    <string name="empty_search_title">Dokumen tidak ditemukan</string>
+    <string name="empty_search_subtitle">Coba kata kunci lain untuk mencari riwayat scan.</string>
+
+    <plurals name="page_count">
+        <item quantity="one">%1$d halaman</item>
+        <item quantity="other">%1$d halaman</item>
+    </plurals>
+
+    <string name="save_dialog_title">Simpan Dokumen</string>
+    <string name="save_dialog_label">Nama file PDF</string>
+    <string name="save_dialog_helper">Ekstensi .pdf ditambahkan otomatis</string>
+    <string name="save_dialog_error_empty">Nama file tidak boleh kosong</string>
+
+    <string name="rename_dialog_title">Ganti Nama Dokumen</string>
+    <string name="delete_dialog_title">Hapus Dokumen?</string>
+    <string name="delete_dialog_message">Dokumen \"%1$s\" akan dihapus permanen dari riwayat.</string>
+
+    <string name="viewer_page_indicator">Halaman %1$d / %2$d</string>
+    <string name="viewer_error_load">Gagal membuka file PDF.</string>
+
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_language_section">Bahasa</string>
+    <string name="settings_language_indonesian">Indonesia</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_system">Ikuti Sistem</string>
+    <string name="settings_about_section">Tentang Aplikasi</string>
+    <string name="settings_version_label">Versi</string>
+    <string name="settings_offline_note">Bekerja offline sepenuhnya, tanpa akun dan tanpa iklan.</string>
+
+    <string name="msg_scan_saved">Dokumen tersimpan</string>
+    <string name="msg_scan_cancelled">Pemindaian dibatalkan</string>
+    <string name="msg_scan_failed">Gagal memulai pemindai: %1$s</string>
+    <string name="msg_renamed">Nama dokumen diperbarui</string>
+    <string name="msg_deleted">Dokumen dihapus</string>
+    <string name="msg_saved_downloads">Tersimpan di folder Unduhan</string>
+    <string name="msg_save_downloads_failed">Gagal menyimpan ke Unduhan</string>
+    <string name="msg_whatsapp_not_installed">WhatsApp tidak terpasang, membuka menu bagikan…</string>
+    <string name="msg_share_chooser_title">Bagikan PDF</string>
+</resources>
