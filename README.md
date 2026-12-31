@@ -25,14 +25,46 @@ Alamat GitHub Pages pada kedua repository sudah cocok dengan tautan yang ditetap
 
 **Mode demo:** kedua halaman GitHub Pages menyediakan mode simulasi terisolasi di browser. Data demo tidak sama dengan database produksi. Integrasi backend produksi—jika digunakan—dikelola secara terpisah oleh masing-masing web app.
 
-## Tampilan aplikasi Android
+## Galeri tampilan fitur
 
-Screenshot di bawah diambil langsung dari aplikasi yang berjalan pada emulator, menggunakan tema gelap dan aksen emas ARISTA.
+Mockup ponsel membingkai screenshot aktual ARISTA dan halaman demo BMN/To-Do. Bingkai hanya untuk presentasi; isi layar adalah tampilan aplikasi. Data pada screenshot web merupakan data simulasi.
 
-<div align="center">
-  <img src="docs/screenshots/arista-portal.png" alt="Portal utama ARISTA dengan pintasan layanan" width="320">
-  <img src="docs/screenshots/arista-arsip.png" alt="Pemindai dan arsip dokumen ARISTA" width="320">
-</div>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/mockups/arista-portal.png" alt="Mockup ponsel: portal utama ARISTA" width="220"><br>
+      <strong>Portal ARISTA</strong><br>
+      Akses arsip digital, BMN Masuk, dan To-Do dari satu tempat.
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/mockups/arista-arsip.png" alt="Mockup ponsel: pemindai dan arsip dokumen ARISTA" width="220"><br>
+      <strong>Pemindai &amp; Arsip</strong><br>
+      Scan atau impor PDF, cari teks OCR, lalu simpan atau bagikan.
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/mockups/bmn-dashboard.png" alt="Mockup ponsel: dashboard Aset BMN Masuk" width="220"><br>
+      <strong>Dashboard BMN</strong><br>
+      Pantau jumlah unit, status distribusi, BAST, dan ringkasan aset.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/mockups/bmn-form.png" alt="Mockup ponsel: formulir pencatatan BMN dengan OCR" width="220"><br>
+      <strong>Pencatatan BMN</strong><br>
+      Catat surat dan barang; OCR membantu pengisian data awal.
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/mockups/todo-dashboard.png" alt="Mockup ponsel: dashboard To-Do Kantor" width="220"><br>
+      <strong>Dashboard To-Do</strong><br>
+      Pantau pekerjaan, rutinitas, tenggat, dan progres tim.
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/mockups/todo-kalender.png" alt="Mockup ponsel: kalender tugas To-Do Kantor" width="220"><br>
+      <strong>Kalender Tugas</strong><br>
+      Lihat agenda dan tenggat tim dalam tampilan mingguan.
+    </td>
+  </tr>
+</table>
 
 ## Fitur aplikasi Android
 
@@ -59,13 +91,6 @@ Web app BMN berfokus pada penerimaan dan pencatatan barang transfer masuk:
 - **Pelaporan:** mengekspor laporan terfilter ke Excel atau mencetak PDF, baik laporan umum maupun per bidang.
 - **PWA:** dapat dipasang sebagai aplikasi web dan mendukung pemulihan sesi aktif ke beranda.
 
-Screenshot dashboard dan formulir berikut menggunakan data simulasi dari halaman demo:
-
-<div align="center">
-  <img src="docs/screenshots/bmn-dashboard.png" alt="Dashboard pengelola Aset BMN Masuk" width="320">
-  <img src="docs/screenshots/bmn-form.png" alt="Formulir pencatatan BMN masuk dengan bantuan OCR" width="320">
-</div>
-
 ### To-Do List Kantor — `ofy424/todo-kantor`
 
 Web app To-Do membantu tim mencatat pekerjaan, tenggat, surat masuk, dan bukti kerja:
@@ -78,13 +103,6 @@ Web app To-Do membantu tim mencatat pekerjaan, tenggat, surat masuk, dan bukti k
 - **Bukti kerja:** mengunggah foto yang dikompresi otomatis atau PDF hingga 5 MB ke penyimpanan Google Drive privat pada konfigurasi produksi.
 - **Kalender tenggat:** strip kalender tujuh hari dengan penanda tugas dan linimasa berdasarkan tenggat.
 - **Laporan:** melihat dan mengunduh PDF A4 per hari, minggu, bulan, tahun, atau rentang tanggal pilihan.
-
-Screenshot berisi data contoh pada halaman demo:
-
-<div align="center">
-  <img src="docs/screenshots/todo-dashboard.png" alt="Dashboard progres tim To-Do Kantor" width="320">
-  <img src="docs/screenshots/todo-kalender.png" alt="Kalender tenggat tugas To-Do Kantor" width="320">
-</div>
 
 ## Batas integrasi dan penyimpanan
 
